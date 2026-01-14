@@ -246,6 +246,12 @@ nav {
 }
 
 @media screen and (max-width:1023px) {
+  .nav {
+    
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+  }
   .nav__menu {
     position: fixed;
     bottom: 2rem;
@@ -298,7 +304,7 @@ nav {
 
 /* Active link */
 .active-link {
-  background: linear-gradient(101deg, hsl(30, 70%, 53%), hsl(30, 70%, 47%));
+  background: var(--first-color-light);
   color: #fff;
   box-shadow: 0 4px 8px hsla(228, 66%, 45%, .25);
 }
